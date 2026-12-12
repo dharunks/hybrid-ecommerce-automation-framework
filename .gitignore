@@ -1,0 +1,66 @@
+
+# ==========================================
+# Maven Build Output
+# ==========================================
+target/
+
+# ==========================================
+# Configuration Files and Credentials
+# ==========================================
+src/main/resources/config.properties
+tokens/
+
+# ==========================================
+# IDE Files
+# ==========================================
+.classpath
+.project
+.settings/
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Test Reports and Generated Output
+# ==========================================
+test-output/
+reports/
+extent-reports/
+
+# ==========================================
+# Screenshots Generated During Test Execution
+# ==========================================
+screenshots/
+
+# ==========================================
+# Other Generated Files
+# ==========================================
+*.class
+*.jar
+
+
+
+# Sensitive credentials
+src/main/resources/config.properties
+src/main/resources/credentials.json
+
+# Build output
+target/
+
+# Generated reports
+test-output/
+reports/
+extent-reports/
+
+# Screenshots
+screenshots/
